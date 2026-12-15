@@ -1,0 +1,15 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+venv_test/
+models/
+Packages-Transformer/
+.cache/
+.env
+*.safetensors
+*.bin
+*.pt
+*.pth
+.DS_Store
